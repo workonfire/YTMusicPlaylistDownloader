@@ -1,0 +1,4 @@
+requests~=2.32.4
+yt-dlp~=2025.8.11
+mutagen~=1.47.0
+pillow~=11.3.0
